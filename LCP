@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>[Ton Nom/Marque] — Audit & Site vitrine</title>
+  <meta name="description" content="Audit visibilité + création de site vitrine pour indépendants et petits commerces. Basé à [Ville]." />
+  <style>
+    :root { --bg:#0b0f19; --card:#111827; --text:#e5e7eb; --muted:#9ca3af; --accent:#60a5fa; }
+    *{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial;
+      background:linear-gradient(180deg,#070a12, #0b0f19); color:var(--text);}
+    a{color:inherit} .wrap{max-width:1000px;margin:0 auto;padding:28px 18px}
+    .nav{display:flex;justify-content:space-between;align-items:center;gap:14px;position:sticky;top:0;
+      background:rgba(11,15,25,.7);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.06)}
+    .brand{font-weight:700;letter-spacing:.3px}
+    .links{display:flex;gap:14px;flex-wrap:wrap;font-size:14px;color:var(--muted)}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:var(--accent);color:#06101f;
+      text-decoration:none;font-weight:700}
+    .btn.ghost{background:transparent;color:var(--text);border:1px solid rgba(255,255,255,.14)}
+    .hero{padding:34px 0 14px}
+    h1{font-size:38px;line-height:1.1;margin:0 0 12px}
+    p{color:var(--muted);line-height:1.6;margin:0 0 14px}
+    .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:16px}
+    .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:14px;margin:18px 0 6px}
+    .card{grid-column:span 12;background:rgba(17,24,39,.7);border:1px solid rgba(255,255,255,.08);
+      border-radius:16px;padding:16px}
+    @media(min-width:800px){ .col4{grid-column:span 4} .col6{grid-column:span 6} .col8{grid-column:span 8} }
+    .tag{display:inline-block;font-size:12px;color:#c7d2fe;background:rgba(99,102,241,.12);
+      border:1px solid rgba(99,102,241,.25);padding:4px 8px;border-radius:999px;margin-bottom:10px}
+    .h2{font-size:22px;margin:0 0 8px}
+    ul{margin:10px 0 0 18px;color:var(--muted)}
+    .footer{padding:26px 0;color:var(--muted);font-size:13px}
+    input, textarea{width:100%;padding:10px 12px;border-radius:12px;border:1px solid rgba(255,255,255,.12);
+      background:rgba(0,0,0,.2);color:var(--text);outline:none}
+    textarea{min-height:110px;resize:vertical}
+    label{display:block;margin:10px 0 6px;color:var(--muted);font-size:14px}
+    .small{font-size:13px;color:var(--muted)}
+  </style>
+</head>
+
+<body>
+  <div class="nav">
+    <div class="wrap" style="display:flex;justify-content:space-between;align-items:center;gap:14px;">
+      <div class="brand">[Ton Nom/Marque]</div>
+      <div class="links">
+        <a href="#services">Services</a>
+        <a href="#process">Process</a>
+        <a href="#packs">Packs</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <section class="hero">
+      <span class="tag">Audit • Site vitrine • Local</span>
+      <h1>J’aide les indépendants à obtenir plus de demandes grâce à un audit clair et un site vitrine qui convertit.</h1>
+      <p>Basé à <b>[Ville]</b>. Je repère ce qui bloque (Google / site / messages), puis je mets en place une page simple,
+         rapide et optimisée mobile pour générer des appels et des devis.</p>
+      <div class="cta">
+        <a class="btn" href="#contact">Demander un audit (gratuit)</a>
+        <a class="btn ghost" href="https://wa.me/[TON_NUMERO]" target="_blank" rel="noreferrer">WhatsApp</a>
+      </div>
+      <p class="small">Réponse en général sous 24h. Aucun engagement sur l’audit.</p>
+    </section>
+
+    <section id="services" class="grid">
+      <div class="card col4">
+        <div class="h2">Audit visibilité & conversion</div>
+        <p>Un diagnostic rapide et actionnable pour comprendre pourquoi ça ne transforme pas.</p>
+        <ul>
+          <li>Google Business + cohérence infos</li>
+          <li>CTA (appel/devis) & parcours client</li>
+          <li>Priorités “impact fort / effort faible”</li>
+        </ul>
+      </div>
+
+      <div class="card col4">
+        <div class="h2">Création de site vitrine</div>
+        <p>Une page propre qui présente tes services et pousse à l’action.</p>
+        <ul>
+          <li>Design mobile-first</li>
+          <li>Sections services + preuves + FAQ</li>
+          <li>Formulaire + bouton appel/WhatsApp</li>
+        </ul>
+      </div>
+
+      <div class="card col4">
+        <div class="h2">Optimisation Google Business</div>
+        <p>Pour apparaître plus souvent sur Google (et rassurer).</p>
+        <ul>
+          <li>Description + services + catégories</li>
+          <li>Photos / posts / avis (méthode)</li>
+          <li>Liens de réservation / devis</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="process" class="grid">
+      <div class="card col6">
+        <div class="h2">Comment ça se passe</div>
+        <ol style="color:var(--muted);line-height:1.7;margin:10px 0 0 18px;">
+          <li>Appel 10 minutes → objectifs + client type</li>
+          <li>Audit + recommandations + plan clair</li>
+          <li>Création du site → mise en ligne → retouches</li>
+        </ol>
+      </div>
+      <div class="card col6">
+        <div class="h2">Ce dont j’ai besoin</div>
+        <ul>
+          <li>Ton activité + zone + horaires</li>
+          <li>Liste de tes services (même brute)</li>
+          <li>2–10 photos (ou j’utilise des placeholders)</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="packs" class="grid">
+      <div class="card col4">
+        <span class="tag">Starter</span>
+        <div class="h2">Site vitrine 1 page</div>
+        <p>Idéal pour démarrer vite.</p>
+        <ul>
+          <li>1 page (services, preuves, contact)</li>
+          <li>Optimisé mobile</li>
+          <li>1 série de retouches</li>
+        </ul>
+        <p class="small">Prix : [à partir de … €]</p>
+      </div>
+
+      <div class="card col4">
+        <span class="tag">Local</span>
+        <div class="h2">Audit + Site vitrine</div>
+        <p>Le meilleur combo conversion.</p>
+        <ul>
+          <li>Audit complet</li>
+          <li>Site vitrine + CTA</li>
+          <li>SEO local de base</li>
+        </ul>
+        <p class="small">Prix : [à partir de … €]</p>
+      </div>
+
+      <div class="card col4">
+        <span class="tag">Pro</span>
+        <div class="h2">3–5 pages</div>
+        <p>Quand tu veux détailler.</p>
+        <ul>
+          <li>Services + À propos + Contact</li>
+          <li>FAQ / réalisations</li>
+          <li>Analytics (option)</li>
+        </ul>
+        <p class="small">Prix : [sur devis]</p>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card col8">
+        <div class="h2">Exemples / réalisations</div>
+        <p>Ajoute ici 2–3 captures, maquettes, ou mini études de cas (avant/après).</p>
+        <p class="small">Astuce : même sans clients, tu peux faire 2 “démos” fictives pour un barber/resto/artisan.</p>
+      </div>
+      <div class="card col4">
+        <div class="h2">Zone</div>
+        <p>📍 [Ville] + alentours</p>
+        <p class="small">Je peux aussi travailler à distance (visio).</p>
+      </div>
+    </section>
+
+    <section id="contact" class="grid">
+      <div class="card col6">
+        <div class="h2">Contact</div>
+        <!-- Option simple: mailto. Option pro: Formspree/Netlify Forms. -->
+        <form action="mailto:[TON_EMAIL]" method="post" enctype="text/plain">
+          <label>Nom</label>
+          <input name="Nom" required />
+          <label>Téléphone / Email</label>
+          <input name="Contact" required />
+          <label>Ton besoin</label>
+          <textarea name="Besoin" placeholder="Audit / site vitrine / Google Business…"></textarea>
+          <div style="margin-top:12px;display:flex;gap:10px;flex-wrap:wrap;">
+            <button class="btn" type="submit">Envoyer</button>
+            <a class="btn ghost" href="https://wa.me/[TON_NUMERO]" target="_blank" rel="noreferrer">WhatsApp</a>
+          </div>
+        </form>
+        <p class="small">En envoyant ce message, tu acceptes d’être recontacté. (Ajoute une politique RGPD si tu collectes des données.)</p>
+      </div>
+
+      <div class="card col6">
+        <div class="h2">À propos</div>
+        <p>[2–4 lignes sur toi : étudiant / ton approche / pourquoi tu fais ça.]</p>
+        <ul>
+          <li>Réponse rapide</li>
+          <li>Livrables clairs</li>
+          <li>Objectif : plus d’appels / devis</li>
+        </ul>
+        <p class="small">Mentions légales / politique : ajoute un lien si tu veux être carré (surtout si formulaire).</p>
+      </div>
+    </section>
+
+    <div class="footer">
+      © <span id="y"></span> [Ton Nom/Marque] — <a href="#">Mentions légales</a> — <a href="#">Politique de confidentialité</a>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
